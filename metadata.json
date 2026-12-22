@@ -1,0 +1,6 @@
+{
+  "name": "DoonCrest Advisory",
+  "description": "Independent finance, property, insurance, referral, business consultancy, and curated affiliate platform serving Dehradun, Uttarakhand, and India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
